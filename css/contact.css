@@ -41,13 +41,13 @@
 .details{
 display: flex;
 flex-direction: column;
-gap: 1rem;
+gap: 2rem;
 }
 
 .span{
 display: flex;
 flex-direction: column;
-gap: 1rem;
+gap: 2rem;
 margin-right: 0.5rem;
 }
 
@@ -70,12 +70,9 @@ text-align: left;
 
 
 .content{
-display: flex;
-flex-direction: row;
-gap: 2rem;
-justify-content: flex-start;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
 align-content: center;
-
 }
 
 .contact-form form{
